@@ -2,9 +2,29 @@ The tweets endpoint contains your standard CRUD operations, here we will detail 
 
 Base Path `/tweets`
 
-## Create new entry [/create (POST)]
-## Get entry by ID [/:id (GET)]
-## List all by User ID [/all/:userId (GET)]
-## Update by ID [/:id (PUT)]
-## Delete by ID [/:id (POST)]
+## Create a new entry
+
+Path: `/create`
+Method: POST
+
+## Get entry by ID
+
+Path: `/:id`
+Method: GET
+
+## List all by User ID
+
+Path: `/all/:userId`
+Method: GET
+
+## Update by ID
+
+Path: `/:id`
+Method: PUT
+
+## Delete by ID
+
+Path: `/:id`
+Method: DELETE
+
 
