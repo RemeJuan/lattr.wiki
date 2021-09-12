@@ -1,6 +1,4 @@
-![Lattr](readme/lattr_logo.png)
-
-[![codecov](https://codecov.io/gh/RemeJuan/lattr/branch/main/graph/badge.svg?* token=XeKra2LhuM)](https://codecov.io/gh/RemeJuan/lattr)
+![Lattr Logo](https://github.com/RemeJuan/lattr/blob/main/readme/lattr_logo.png)
 
 # Lattr
 
@@ -14,7 +12,7 @@ randomization on the exact minute of posting.
 
 You could also provide a timestamp in the payload to specify a post time.
 
-Additionally, you can configure a time range, to, for example, post only between 6 am and 6 pm, and optionally a daily post
+Additionally, you can configure a time range, too, for example, post only between 6 am and 6 pm, and optionally a daily post
 quantity, this would then calculate the hour based on allowed hours divided by total posts to post, thereby
 automatically scheduling up additional posts for the following day and potentially building up a long queue.
 
