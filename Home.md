@@ -1,7 +1,5 @@
 ![Lattr Logo](https://github.com/RemeJuan/lattr/blob/main/readme/lattr_logo.png)
 
-# Lattr
-
 Lattr (later) is a small API driven Twitter scheduler, in practice, it would be something like a lite version
 of [Buffer](https://buffer.com) or [Hootsuite](http://hootsuite.com). In the current version, posts can be scheduled
 using an API/Webhook, however, a Web/Mobile UI will come a little further down the line.
