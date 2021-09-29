@@ -40,7 +40,7 @@ What they all mean and how to set them up:
 * **SCHEDULES** - Depends on schedule type
     * **FIXED** - A comma-separated list of time slots, eg "01:53,03:17,05:21,06:09,08:11", 24hr time
     * **RANDOM_MINUTE** - A comma-separated list of "hours", eg "1,3,5,6,8"
-* ** SCHEDULE_DAYS** A comma-separated list of weekdays on which you want automated posts to be scheduled, for example: "Monday,Tuesday,Wednesday,Thursday,Friday", meaning no posts would be scheduled for a Saturday or Sunday
+* ** SCHEDULE_DAYS** A comma-separated list of weekdays on which you want automated posts to be scheduled, for example: _"Monday,Tuesday,Wednesday,Thursday,Friday"_, meaning no posts would be scheduled for a Saturday or Sunday
 * **INTERVAL** - when the type is set as INTERVAL, provide a number to denote hours between posts, eg 3.
 * **CRON_SCHEDULE** - Cron string to control the schedulers checking of the DB for pending posts, default: "*/5 6-18 * * *"
 * **TOKEN_VALIDITY_HOURS** - Default number of hours a token is valid for, can be overridden with the create request
